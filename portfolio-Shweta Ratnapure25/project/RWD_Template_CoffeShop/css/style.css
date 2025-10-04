@@ -1,0 +1,1184 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+html body{
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+.head-div{
+    background-color:black;
+    padding: 5px 0;
+    color: white;
+    text-align: center;
+    height: 80px;
+    
+   
+}
+/* .head-div2{
+    display: flex;
+    justify-content: space-evenly;
+  align-items: center;
+} */
+.head-div-h2{
+    color: white;
+    font-size: 15px;
+}
+.head-icons{
+    margin-top: 10px;
+}
+
+.list-parent{
+    display: none;
+}
+
+
+
+.list{
+    list-style-type: none;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    margin:20px 0;
+    text-decoration: none;
+
+}
+.anchor{
+    color: white;
+    text-decoration: none;
+}
+.nav{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 50px;
+    margin-top: 10px;
+}
+.nav-parent{
+    display: none;
+
+}
+.nav-logo{
+    width: 130px;
+    height: 80px;
+  
+}
+.menu{
+    
+    width: 50px;
+    color: black;
+   
+}
+.search-icon{
+width:20px;
+/* margin: 0 auto; */
+
+height: 30px;
+/* position:relative;
+right:20px ; */
+color: black;
+background-color: white
+}
+.background{
+    background-image: url("../Image/Background/coffeebean-hero-espresso.jpg");
+   background-size: cover;
+     background-size:100% 100% ; 
+    background-repeat: no-repeat;
+    height:550px;
+    background-position: center;
+    /* width: 100%; */
+    margin-top: 20px;
+    margin-bottom:80px;
+    box-shadow: 10px 10px 5px 5px #e8eae1 ;
+}
+
+.main-section{
+    height: 300px;
+    width: 100%;
+    /* height: 100vh; */
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding: 250px 0;
+    margin: 0 auto;
+}
+
+.background-para{
+    text-align: center;
+   
+    text-wrap:balance;
+    color: #f77f00;
+    transition-duration:3s;
+    transition-timing-function:linear ;
+    
+}
+.description{
+    font-family: Arial, Helvetica, sans-serif; 
+    text-align: center;
+    text-wrap:balance;
+    transition-duration:9s;
+    transition-timing-function:linear;
+
+   
+  
+}
+.description:hover{
+    color: #7f858c;
+   
+    
+}
+
+
+
+.para-2{
+    padding: 10px 0;
+   
+    text-wrap:balance;
+    /* position: relative;
+    top:350px; */
+    text-align: center;
+    color: rgb(101, 93, 93);
+    transition-duration:9s;
+    transition-timing-function:ease-in-out;
+
+}
+.para-2:hover{
+    color:rgb(37, 35, 35) ;
+
+}
+/* *********************************************** */
+
+.featured-box{
+  text-wrap: balance;
+  margin: 40px 0;
+}
+.para-section{
+    color: #f77f00;
+    font-size: 15px;
+    text-align: center;
+  
+    
+   
+}
+.head-section{
+    font-size: 40px;
+    text-align: center;
+  
+
+}
+
+.background2{
+    background: url("../Image/Background/boxes.jpg");
+    width: 100%;
+    margin: 0 auto;
+    height: 500px;
+    background-size: 100% 100%;
+    transition-duration: 8s;
+ 
+ }
+ .background2:hover{
+    opacity: 0.8;
+ }
+ .box{
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    
+
+  }
+ 
+      
+   
+ 
+ 
+
+.box-h2{
+ 
+   margin: 20px 0;
+   color: white;
+   text-align: center;
+   /* line-height: 200px; */
+   font-size: 40px;
+   position: relative;
+   bottom: 100px;
+   transition-duration: 5s;
+   animation-name: indent;
+   animation-iteration-count: infinite;
+   animation-timing-function: linear;
+   animation-duration: 2s;
+ }
+ @keyframes indent{
+    
+     10%{
+         color: #f77f00;
+         
+     }
+   
+     20%{
+        color: #ffb703;
+     }
+  }
+ 
+
+.box-p{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    margin: 20px 0;
+    position: relative;
+    bottom: 100px;
+}
+ .btn-box{
+    width:50%;
+    margin: 0 auto;
+    text-align: center;
+    color:black;
+    background-color:#fff;
+    border:none;
+    height: 40px; 
+   position: relative;
+   bottom: 100px;
+  
+   
+}
+.btn-box:hover{
+  background-color: black;
+  color: white;  
+  box-shadow: 10px 10px 20px 10px #f4f4f2;
+  transition-duration: 2s;
+}
+
+
+
+/* ******************section1 close******************************************* */
+.dark-roast{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:500px;
+    margin-top:40px;
+}
+  
+
+.section2-para{
+    text-align: center;
+    color: black;
+    margin: 20px 0;
+    font-size: 20px;
+    animation-name: Slide;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 2s;
+}
+@keyframes Slide{
+    /* from{font-size: 20px;}
+    to{ font-size: 10px;} */
+    10%{
+        color: #f77f00;
+        
+    }
+    20%{
+        color: black;
+    }
+}
+  
+
+
+  
+
+.section2-para2{
+    text-align: center;
+    color: black;
+    margin: 20px 0;
+    animation-name: Slide;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s; 
+   
+}
+
+  
+
+/* ************************************************* */
+.swiss-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:80%;
+    height: 500px;
+    margin: 0 auto;
+}
+  
+
+.section3-para{
+    text-align: center;
+    color: black;
+    margin: 20px 0;
+    font-size: 20px;
+    animation-name: Slide;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 5s;
+}
+@keyframes Slide{
+    /* from{margin-top: 20px;}
+    to{ margin-top: 20px;} */
+    10%{
+        color: #f77f00;
+        font-size: 20px;
+    }
+    20%{
+        color: black;
+    }
+}
+   
+
+.section3-para2{
+    text-align: center;
+    color: black;
+    margin: 20px 0; 
+    animation-name: Slide;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+
+}
+.vanila-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:80%;
+    height: 500px;
+    margin: 0 auto;
+    /* box-shadow: 10px 10px 20px  10px #868685; */
+}
+
+    
+
+ .section4-para{
+    text-align: center;
+    color:rgb(14, 12, 12);
+    font-size: 20px;
+    margin: 20px 0;
+    animation-name: Slide;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 5s;
+}
+@keyframes Slide{
+   
+    10%{
+        color: #f77f00;
+        /* font-size: 20px; */
+    }
+    20%{
+        color: #d7750c;
+    }
+}
+ 
+ 
+   
+
+   
+
+.section4-para2{
+    text-align: center;
+    color: black; 
+    font-size: 20px;
+    margin: 20px 0;
+    animation-name: Slide;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+  }
+ 
+
+
+   
+
+.btn2{
+    width:80%;
+    text-align: center;
+    color:black;
+    background-color: white;
+    border-radius:none;
+    border:2px solid orange;
+    height: 40px; 
+     margin: 0 auto;
+     transition: 0.5s; 
+    
+}
+/* ******************************************section3 close****************************************************************************** */
+.button-section4{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    background-color: white;
+    animation-name: shop;
+    animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 2s;
+}
+@keyframes shop{
+    /* from{margin-top: 80px;}
+    to{ margin-top: 40px;} */
+    10%{
+        background-color: linear-gradient(red,orange);
+    }
+    20%{
+        color: rgb(194, 131, 14);
+    }
+}
+
+.btn4{
+    width: 50%;
+    align-items: center;
+    height: 40px;
+    border-radius: none;
+    margin: 0 auto;
+    background-color: white;
+    border: 2px solid orangered;
+    /* box-shadow: 10px 10px 20px 10px #ffb703; */
+}
+.btn4:hover{
+    background-color: #f77f00;
+    color:white;
+    box-shadow: 10px 10px 20px 10px #ffb703;
+}
+.cold-Brew{
+    background-image: url("../Image/Background/Cold-Brew.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:center right ;
+    background-size:100% 100%;
+    height:500px;
+    width:100%;
+   margin:40px 0;
+   box-shadow: 10px 10px 20px 10px #f2f3f5;
+}
+.cold-Brew-class{
+    /* width: 100%; */
+    /* height: 100vh; */
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.cofee-para{
+    /* width: 80%; */
+    padding: 50px 0;
+    margin: 0 auto;
+ color: #f77f00;
+ text-align: center;
+ font-size: 20px;
+ text-wrap: balance;
+}
+.cofee-para2{
+   
+     
+     width: 80%;
+     margin: 0 auto;
+     text-align: center;
+     font-weight: 500;
+     color: rgb(15, 15, 15);
+     font-size: 20px;
+}
+.cold-Brew h2{
+   
+    margin:0 auto;
+    text-align: center;
+ 
+    
+}
+
+.section5-btn{
+    width: 100px;
+    align-items: center;
+    height: 40px;
+    border-radius: none;
+    margin: 0 auto;
+    background-color: white;
+    border: 2px solid orangered;
+    margin-top: 40px;
+    
+} 
+.section5-btn:hover{
+    background-color: #f77f00;
+    color:white;
+    box-shadow: 10px 10px 20px 10px #ffb703;
+}
+/* **************************section4 end*************************************** */
+.section6-image{
+   align-content: center;
+    height: 500px;
+    width: 100%;
+    background-image: url("../Image/Background/coffeebean-01.jpg");
+    background-size: cover;
+    text-align: center;
+   box-shadow: 20px 20px 10px 10px #edeff2;
+}
+  
+
+
+.interview{
+    font-size: 40px;
+    color: white;
+   margin: 20px 0;
+   text-align: center;
+   text-wrap: balance;
+   animation-name: indent-one;
+   animation-iteration-count: infinite;
+   animation-timing-function: linear;
+   animation-duration: 5s;
+ }
+ @keyframes indent-one{
+    
+     10%{
+         color: #f77f00;
+         font-weight: 800;
+         
+     }
+   
+     20%{
+        color: #ffb703;
+     }
+  }
+
+
+.meeting{
+    color: white;
+    margin: 20px 0;
+    text-align: center;
+    text-wrap: balance;  
+}
+.button4{
+    width:50%;
+    text-align: center;
+    color:black;
+    background-color:#fff;
+    border:none;
+    height: 40px; 
+  margin: 0 auto; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+   
+}
+.button4:hover{
+  background-color: black;
+  color: white;  
+  box-shadow: 10px 10px 20px 10px #868685;
+  transition-duration: 2s;
+}
+
+
+
+/* ********************************************************************************************************** */
+/* .combine{
+    display: flex;
+    justify-content: space-between;
+} */
+.beans-image{
+     height: 500px;
+     width: 100%;
+     background-image: url("../Image/Background/coffeebean-beans-square.jpg");
+     background-size: cover;
+    box-shadow: 20px 20px 10px 10px #e9ebec;
+    background-position: center;
+    margin: 0 auto; 
+    
+ }
+ .beans-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+ }
+  .beans-para{
+     color: white;
+     font-size: 30px;
+     margin-top: 20px;
+     text-wrap: balance;
+     text-align: center;
+     animation-name: indent-two;
+     animation-iteration-count: infinite;
+     animation-timing-function: linear;
+     animation-duration: 5s;
+
+   }
+   @keyframes indent-two{
+      
+       10%{
+           color: #f77f00;
+           font-weight: 800;
+           
+       }
+     
+       20%{
+          color: #d69d0d;
+       }
+    }
+ 
+ 
+ .beans-h2{
+color: white;
+font-size: 30px;
+font-weight: 400;
+margin: 10px 0;
+ }
+ .beans-btn{
+     width:150px;
+     text-align: center;
+     color:black;
+     background-color:#fff;
+     border:none;
+     height: 40px; 
+     margin-top: 10px; 
+     font-weight: 500;
+    
+ }
+ .beans-btn:hover{
+   background-color: black;
+   color: white;  
+   box-shadow: 10px 10px 20px 10px #868685;
+   transition-duration: 2s;
+ } 
+ /* ******************************************************** */
+.latte-image{
+    background-image: url("../Image/Background/coffeebean-latte-art-1.jpg");
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    box-shadow: 20px 20px 10px 10px #e3e5e7;
+    background-position: center;
+    margin: 0 auto;
+
+}
+.latte-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+ }
+  .latte-para{
+     color: white;
+    margin: 20px 0;
+    text-align: center;
+    text-wrap: balance;
+    font-size: 40px;
+    animation-name: indent-three;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+  }
+  @keyframes indent-three{
+     
+      10%{
+          color: #f77f00;
+          font-weight: 800;
+          
+      }
+    
+      20%{
+         color: #ffb703;
+      }
+   }
+ 
+ 
+ 
+ .latte-btn{
+     width:150px;
+     text-align: center;
+     color:black;
+     background-color:#fff;
+     border:none;
+     height: 40px; 
+     margin-top: 10px; 
+    
+ }
+ .latte-h2{
+    color: white;
+    font-size: 40px;
+    margin: 10px 0;
+ }
+ .latte-btn:hover{
+   background-color: black;
+   color: white;  
+   box-shadow: 10px 10px 20px 10px #868685;
+   transition-duration: 2s;
+ } 
+ .latte-para{
+    margin: 40px 0;
+   }
+ 
+
+
+
+
+
+
+
+
+
+/* ****************************************************************** */
+.cup{
+    background-image: url("../Image/Background/coffeebean-hero-coffee-cup.jpg");
+    background-size: cover;
+    background-position: center right;
+    margin: 0 auto;
+    height: 500px;
+    box-shadow: 10px 10px 10px 10px #f2f2ef;
+    width: 100%;
+}
+.cup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    align-content: center;
+    margin: 20px 0;
+   
+ }
+ .cup-para{
+    /* font-size: 20px; */
+    text-wrap: balance;
+    margin: 10px 0;
+    animation-name: indent-four;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+  }
+  @keyframes indent-four{
+     
+      10%{
+          color: #f77f00;
+          font-weight: 800;
+          
+      }
+    
+      20%{
+         color: #ffb703;
+      }
+   
+    
+ }
+ .cup-para2{
+    font-size: 20px;
+    width: 40%;
+    text-wrap: balance;
+    transform: translate(20px);
+    transform: skew(4);
+    animation-name: indent-four;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 8s;
+  }
+  @keyframes indent-four{
+     
+      10%{
+          color:#FF8C00;
+
+          
+      }
+    
+      30%{
+        color: #e87909;
+      }
+
+ }
+ 
+ .cup-h2{
+    color: black;
+   text-align: center;
+    text-wrap: balance;
+    margin: 10px 0;
+    animation-name: indent-four-h2;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+  }
+  @keyframes indent-four-h2{
+     
+      10%{
+          color:#FF8C00;
+
+          
+      }
+    
+      30%{
+        color: #e87909;
+      }
+
+ }
+ 
+
+ 
+ .order-btn{
+  width: 50%;
+    text-align: center;
+    color:black;
+    background-color:#fff;
+    border:none;
+    height: 40px; 
+    margin: 0 auto; 
+    border:2px solid #ffb703;
+    margin-top: 10px;
+    font-weight: 400;
+   
+}
+.order-btn:hover{
+  background-color: black;
+  color: white;  
+  box-shadow: 10px 10px 5px 5px #868685;
+  transition-duration: 2s;
+} 
+
+
+
+
+
+/* ***************************************************************************************** */
+
+
+
+
+.footer{
+    background-color: black;
+    color: white;
+      height:800px ;
+}
+.footer p{
+    text-align: center;
+    color: white;
+    line-height: 40px;
+}
+.footer h2{
+    text-align: center;
+    color: white;
+}
+.list{
+    list-style-type: none;
+}
+.anchor{
+    text-decoration: none;
+}
+.foot-para1{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+.amaya-logo{
+    width: 20%;                        
+    margin: 0 auto;
+    transform: translate(120px,50px);
+}
+.footer-para2{
+    margin-top: 80px;
+    font-size: 15px;
+}
+@media(min-width:768px){
+    .head-div{
+        display: flex;
+        justify-content: space-evenly;
+        align-items:center;
+
+    }
+   
+    .dash-icon{
+        width: 5%;
+        margin: 0 auto;
+        display: flex;
+    }
+    .main-description{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: 500px;
+    margin: 0 auto;
+    flex-direction: column;
+    transform: scaleY(2,20);
+    
+  
+    }
+    .main-section{
+       height: 200px;
+      transform: translate(10px,30px);
+      width: 50%;
+      text-wrap: balance;
+      font-size: 20px;
+      transform: scale(180px,380px);
+    }
+    
+    .para-2{
+        font-size: 20px;
+        text-wrap: balance; 
+    }
+    .description{
+        margin-top: 10px;
+        text-wrap: balance;
+       
+    }
+    /* **************************** */
+   
+    .box-p{
+        text-wrap: balance;  
+      width: 50%;
+      align-items: center;
+
+    }
+    .btn-box{
+        width: 200px;
+        margin-top: 20px;
+
+    }
+    .background2{
+        width: 90%;
+        margin: 0 auto;
+  
+    }
+    .dark-roast{
+        height: 500px;
+        width: 50%;
+    }
+    .swiss-img{
+        height: 500px;
+        width: 50%;  
+    }
+    .vanila-img{
+        height: 500px;
+        width: 50%;  
+    }
+    .btn4{
+        width: 40%;
+        text-align: center;
+      font-weight: 400;
+    }
+    .combine{
+        display: flex;
+    }
+    /* **************************** */
+    .cofee-para2{
+        width: 30%;
+        text-wrap: balance;
+        margin: 20px 0;
+       
+    }
+    .section6-image{
+        width: 80%;
+        margin: 0 auto;
+    }
+    .meeting{
+        width: 80%;
+        margin: 0 auto;
+        padding: 20px 0;
+        text-align: center;
+    }
+   .interview{
+    font-size: 40px;
+
+   }
+   .button4{
+    width: 40%;
+    margin: 0 auto;
+   }
+   .beans-square-section7{
+    margin: 40px 0;
+   }
+   .beans-image{
+    width: 80%;
+    margin: 0 auto;
+
+   }
+   .beans-para{
+    font-size: 40px;
+    text-align: center;
+   }
+   .beans-h2{
+    font-size: 30px;
+    margin: 20px 0;
+    text-align: center;
+   }
+   /* *************************************** */
+  .cup-para{
+   width: 80%;
+  margin-top: 40px;
+   /* margin-bottom: 100px; */
+   text-align: center;
+   font-size: 20px;
+   font-weight: 400; 
+  }
+  .cup-h2{
+   font-size: 30px;
+   align-content: center;
+  
+  }
+  .cup-para2{
+    width: 80%;
+    text-wrap: balance;
+    margin: 0 auto;
+  }
+  .order-btn{
+    width: 150px;
+    
+  }
+  /* ****************************************** */
+   .latte-image{
+    width: 80%;
+    margin: 0 auto;
+   
+   }
+   .coffeebean-latte-art{
+    margin: 40px 0;
+   }
+   .cup-para2{
+    width: 20%;
+   }
+.white-logo{
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+flex-direction: column;
+align-content: center;
+}
+
+.amaya-logo{
+    width: 20%;                        
+    margin: 0 auto;
+    transform: translate(20px,60px);
+    align-content: center;
+
+}
+
+.sec6-combination{
+    display: flex;
+}
+
+}
+
+@media(min-width:992px){
+   .head-div{
+    height: 40px;
+   }
+    .search-icon{
+        display: none;
+    }
+    
+    .menu{
+        display: none;
+    }
+   
+    .search-icon{
+        display: none;
+    }
+    .head-div2{
+        height: 500px;
+        width: 100%;
+        color: black;
+        position: fixed; 
+        top: 0;
+    }
+    
+    .list-parent{
+        display: block;
+        display: flex;
+        font-size: 20px;
+        font-weight: 800;
+        /* border: 1px solid black; */
+         width:90%; 
+        margin: 0 auto;
+        height: 90px;
+        justify-content:space-between;
+        align-items: center;
+        color: black;
+    }
+    .list-parent li{
+        list-style-type: none;
+    }
+    /* .list-parent{
+        text-decoration: none;
+        font-size: 20px;
+        color:black;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: white;
+        margin: 0 auto;
+    } */
+    .anchor-list{
+        text-decoration: none;
+        color: black;
+    }
+
+   .nav{
+    margin-top: 200px;
+    height: 200px;
+   }
+    .nav-logo{
+        display: none;
+    }
+    .nav-logo2{
+        width: 80px;
+        height: 50px;
+        margin-top: 10px;
+    }
+   .section6-image{
+    width: 50%;
+    margin: 0 auto;
+   
+   }
+   .beans-image{
+    width: 50%;
+    margin: 0 auto;
+   }
+   .latte-image{
+    width: 50%;
+    margin: 0 auto;
+   }
+   /* ***************************************************************** */
+  
+   .dark-roast{
+    width: 50%;
+    margin: 0 auto;
+    height: 500px;
+ 
+   }
+   .sec2-div{
+    margin-top: 40px;
+   }
+   .swiss-img{
+    height: 500px;
+    width: 50%;
+    margin: 0 auto;
+
+   }
+  
+   .combine{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   .section-two{
+    position: relative;
+    bottom: 20px;
+   }
+
+}

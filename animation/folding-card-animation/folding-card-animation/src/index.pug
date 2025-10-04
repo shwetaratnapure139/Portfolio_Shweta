@@ -1,0 +1,34 @@
+- 
+  var articles = [{
+    "title": "Sweet roll gingerbread sweet roll jelly",
+    "category": "Cakes",
+    "date": "1 Jan 2020"
+  },{
+    "title": "Bar cupcake chocolate topping brownie",
+    "category": "Chocolates",
+    "date": "2 Feb 2020"
+  },{
+    "title": "Powder tootsie roll chocolate sugar",
+    "category": "Puddings",
+    "date": "3 Mar 2020"
+  }];
+
+
+
+ol.articles
+  - var i = 1;
+  each article in articles
+    li.articles__article(style="--animation-order:" + i)
+      a.articles__link
+        div.articles__content.articles__content--lhs
+          h2.articles__title !{article.title}
+          div.articles__footer
+            p=article.category
+            time=article.date
+
+        div.articles__content.articles__content--rhs(aria-hidden="true")
+          h2.articles__title !{article.title}
+          div.articles__footer
+            p=article.category
+            time=article.date
+    - i++;

@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 40px;
+}
+.parent{
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    margin: 0 auto;
+}
+.child{
+    width:75%;
+    height: 75%;
+     /* width:50vw; 
+     height: 50vh; */
+    background-color: red;
+    font-size: 50px;
+}
+.child p{
+    /* font-size: 2em; */
+    font-size: 2rem;
+}
